@@ -3,7 +3,7 @@
 Interactive Plotly Dash dashboard for the SEN 381 project **Forecasting Inflation in Nigeria**.
 It shows the headline numbers and one card per research question, each with the question, the finding and the chart.
 
-Live link: _add your Render link here after deploying_
+Live link: https://group17-inflation-dashboard.onrender.com
 
 ## Files
 
